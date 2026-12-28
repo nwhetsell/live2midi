@@ -180,8 +180,6 @@ def live2midi(file_path: Path, arrangement_loop=False, midi_type=1, output_file_
                                 time=int((time + note.duration) * ticks_per_beat),
                                 velocity=int(note.off_velocity)
                             ))
-            else:
-                track_messages.clear()
 
         if len(track_messages) > 0:
             midi_track = mido.MidiTrack()
@@ -196,11 +194,7 @@ def live2midi(file_path: Path, arrangement_loop=False, midi_type=1, output_file_
                 previous_time = time
 
     if len(midi_tracks) < 1:
-        message = f"No MIDI tracks found in “{file_path.name}”"
-        if len(track_filter) > 0:
-           message += f" matching filter “{track_filter}”"
-        message += ", MIDI files will contain no note events"
-        warnings.warn(message)
+        warnings.warn(f"No MIDI messages found in “{file_path.name}”")
 
     if midi_type == 0:
         midi_path = file_path.parent.joinpath("midi")

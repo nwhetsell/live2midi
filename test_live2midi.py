@@ -291,7 +291,7 @@ def test_unlooped_clips_track_name():
 unlooped_messages = [message for message in unlooped_clips_track if not message.is_meta]
 
 def test_unlooped_message_count():
-    assert len(unlooped_messages) == 32
+    assert len(unlooped_messages) == 40
 
 def test_clip():
     message = unlooped_messages[0]
@@ -442,7 +442,7 @@ def test_time_signatures():
     message = time_signature_messages[1]
     assert message.numerator == 3
     assert message.denominator == 4
-    assert message.time == 5280
+    assert message.time == 1920
     message = time_signature_messages[2]
     assert message.numerator == 6
     assert message.denominator == 8

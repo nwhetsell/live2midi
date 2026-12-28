@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Ableton MajorVersion="5" MinorVersion="12.0_12402" SchemaChangeCount="5" Creator="Ableton Live 12.4.16" Revision="e33287a1c79501580a1e0f9f907e320757d3be44">
+<Ableton MajorVersion="5" MinorVersion="12.0_12402" SchemaChangeCount="5" Creator="Ableton Live 12.4.17" Revision="19ef3b958b18fd25287c45f7de46aef38d4a394a">
 	<LiveSet>
-		<NextPointeeId Value="25137" />
+		<NextPointeeId Value="30708" />
 		<OverwriteProtectionNumber Value="3076" />
-		<LomId Value="0" />
+		<LomId Value="1" />
 		<LomIdView Value="0" />
 		<Tracks>
 			<MidiTrack Id="12" SelectedToolPanel="2" SelectedTransformationName="Arpeggiate" SelectedGeneratorName="Rhythm">
@@ -1420,7 +1420,7 @@
 			<MidiTrack Id="15" SelectedToolPanel="2" SelectedTransformationName="Arpeggiate" SelectedGeneratorName="Rhythm">
 				<LomId Value="0" />
 				<LomIdView Value="0" />
-				<IsContentSelectedInDocument Value="true" />
+				<IsContentSelectedInDocument Value="false" />
 				<PreferredContentViewMode Value="0" />
 				<TrackDelay>
 					<Value Value="0" />
@@ -2538,6 +2538,251 @@
 											<Fixed Value="false" />
 										</ExpressionGrid>
 									</MidiClip>
+									<MidiClip Id="9" Time="48">
+										<LomId Value="0" />
+										<LomIdView Value="0" />
+										<CurrentStart Value="48" />
+										<CurrentEnd Value="52" />
+										<Loop>
+											<LoopStart Value="0" />
+											<LoopEnd Value="4" />
+											<StartRelative Value="0" />
+											<LoopOn Value="false" />
+											<OutMarker Value="4" />
+											<HiddenLoopStart Value="0" />
+											<HiddenLoopEnd Value="4" />
+										</Loop>
+										<Name Value="Clip followed by empty clip" />
+										<Annotation Value="" />
+										<Color Value="41" />
+										<LaunchMode Value="0" />
+										<LaunchQuantisation Value="0" />
+										<TimeSignature>
+											<TimeSignatures>
+												<RemoteableTimeSignature Id="0">
+													<Numerator Value="4" />
+													<Denominator Value="4" />
+													<Time Value="0" />
+												</RemoteableTimeSignature>
+											</TimeSignatures>
+										</TimeSignature>
+										<Envelopes>
+											<Envelopes />
+										</Envelopes>
+										<ScrollerTimePreserver>
+											<LeftTime Value="0" />
+											<RightTime Value="4" />
+										</ScrollerTimePreserver>
+										<TimeSelection>
+											<AnchorTime Value="3" />
+											<OtherTime Value="4" />
+										</TimeSelection>
+										<Legato Value="false" />
+										<Ram Value="false" />
+										<GrooveSettings>
+											<GrooveId Value="4" />
+										</GrooveSettings>
+										<Disabled Value="false" />
+										<VelocityAmount Value="0" />
+										<FollowAction>
+											<FollowTime Value="4" />
+											<IsLinked Value="true" />
+											<LoopIterations Value="1" />
+											<FollowActionA Value="4" />
+											<FollowActionB Value="0" />
+											<FollowChanceA Value="100" />
+											<FollowChanceB Value="0" />
+											<JumpIndexA Value="1" />
+											<JumpIndexB Value="1" />
+											<FollowActionEnabled Value="false" />
+										</FollowAction>
+										<Grid>
+											<FixedNumerator Value="1" />
+											<FixedDenominator Value="16" />
+											<GridIntervalPixel Value="20" />
+											<Ntoles Value="2" />
+											<SnapToGrid Value="true" />
+											<Fixed Value="true" />
+										</Grid>
+										<FreezeStart Value="0" />
+										<FreezeEnd Value="0" />
+										<IsWarped Value="true" />
+										<TakeId Value="1" />
+										<IsInKey Value="true" />
+										<ScaleInformation>
+											<Root Value="0" />
+											<Name Value="0" />
+										</ScaleInformation>
+										<AutomationEnvelopesListWrapper LomId="0" />
+										<Notes>
+											<KeyTracks>
+												<KeyTrack Id="16">
+													<Notes>
+														<MidiNoteEvent Time="3" Duration="1" Velocity="100" OffVelocity="64" NoteId="4" />
+													</Notes>
+													<MidiKey Value="60" />
+												</KeyTrack>
+												<KeyTrack Id="10">
+													<Notes>
+														<MidiNoteEvent Time="2" Duration="1" Velocity="100" OffVelocity="64" NoteId="3" />
+													</Notes>
+													<MidiKey Value="64" />
+												</KeyTrack>
+												<KeyTrack Id="5">
+													<Notes>
+														<MidiNoteEvent Time="1" Duration="1" Velocity="100" OffVelocity="64" NoteId="2" />
+													</Notes>
+													<MidiKey Value="67" />
+												</KeyTrack>
+												<KeyTrack Id="0">
+													<Notes>
+														<MidiNoteEvent Time="0" Duration="1" Velocity="100" OffVelocity="64" NoteId="1" />
+													</Notes>
+													<MidiKey Value="72" />
+												</KeyTrack>
+											</KeyTracks>
+											<PerNoteEventStore>
+												<EventLists />
+											</PerNoteEventStore>
+											<NoteProbabilityGroups />
+											<ProbabilityGroupIdGenerator>
+												<NextId Value="1" />
+											</ProbabilityGroupIdGenerator>
+											<NoteIdGenerator>
+												<NextId Value="5" />
+											</NoteIdGenerator>
+										</Notes>
+										<BankSelectCoarse Value="-1" />
+										<BankSelectFine Value="-1" />
+										<ProgramChange Value="-1" />
+										<NoteEditorFoldInZoom Value="-1" />
+										<NoteEditorFoldInScroll Value="0" />
+										<NoteEditorFoldOutZoom Value="3072" />
+										<NoteEditorFoldOutScroll Value="-1273" />
+										<NoteEditorFoldScaleZoom Value="-1" />
+										<NoteEditorFoldScaleScroll Value="0" />
+										<NoteSpellingPreference Value="0" />
+										<AccidentalSpellingPreference Value="3" />
+										<PreferFlatRootNote Value="false" />
+										<ExpressionGrid>
+											<FixedNumerator Value="1" />
+											<FixedDenominator Value="16" />
+											<GridIntervalPixel Value="20" />
+											<Ntoles Value="2" />
+											<SnapToGrid Value="false" />
+											<Fixed Value="false" />
+										</ExpressionGrid>
+									</MidiClip>
+									<MidiClip Id="10" Time="52">
+										<LomId Value="0" />
+										<LomIdView Value="0" />
+										<CurrentStart Value="52" />
+										<CurrentEnd Value="56" />
+										<Loop>
+											<LoopStart Value="0" />
+											<LoopEnd Value="4" />
+											<StartRelative Value="0" />
+											<LoopOn Value="true" />
+											<OutMarker Value="4" />
+											<HiddenLoopStart Value="0" />
+											<HiddenLoopEnd Value="4" />
+										</Loop>
+										<Name Value="" />
+										<Annotation Value="" />
+										<Color Value="41" />
+										<LaunchMode Value="0" />
+										<LaunchQuantisation Value="0" />
+										<TimeSignature>
+											<TimeSignatures>
+												<RemoteableTimeSignature Id="0">
+													<Numerator Value="4" />
+													<Denominator Value="4" />
+													<Time Value="0" />
+												</RemoteableTimeSignature>
+											</TimeSignatures>
+										</TimeSignature>
+										<Envelopes>
+											<Envelopes />
+										</Envelopes>
+										<ScrollerTimePreserver>
+											<LeftTime Value="0" />
+											<RightTime Value="0" />
+										</ScrollerTimePreserver>
+										<TimeSelection>
+											<AnchorTime Value="0" />
+											<OtherTime Value="0" />
+										</TimeSelection>
+										<Legato Value="false" />
+										<Ram Value="false" />
+										<GrooveSettings>
+											<GrooveId Value="4" />
+										</GrooveSettings>
+										<Disabled Value="false" />
+										<VelocityAmount Value="0" />
+										<FollowAction>
+											<FollowTime Value="4" />
+											<IsLinked Value="true" />
+											<LoopIterations Value="1" />
+											<FollowActionA Value="4" />
+											<FollowActionB Value="0" />
+											<FollowChanceA Value="100" />
+											<FollowChanceB Value="0" />
+											<JumpIndexA Value="1" />
+											<JumpIndexB Value="1" />
+											<FollowActionEnabled Value="false" />
+										</FollowAction>
+										<Grid>
+											<FixedNumerator Value="1" />
+											<FixedDenominator Value="16" />
+											<GridIntervalPixel Value="20" />
+											<Ntoles Value="2" />
+											<SnapToGrid Value="true" />
+											<Fixed Value="true" />
+										</Grid>
+										<FreezeStart Value="0" />
+										<FreezeEnd Value="0" />
+										<IsWarped Value="true" />
+										<TakeId Value="2" />
+										<IsInKey Value="true" />
+										<ScaleInformation>
+											<Root Value="0" />
+											<Name Value="0" />
+										</ScaleInformation>
+										<AutomationEnvelopesListWrapper LomId="0" />
+										<Notes>
+											<KeyTracks />
+											<PerNoteEventStore>
+												<EventLists />
+											</PerNoteEventStore>
+											<NoteProbabilityGroups />
+											<ProbabilityGroupIdGenerator>
+												<NextId Value="1" />
+											</ProbabilityGroupIdGenerator>
+											<NoteIdGenerator>
+												<NextId Value="1" />
+											</NoteIdGenerator>
+										</Notes>
+										<BankSelectCoarse Value="-1" />
+										<BankSelectFine Value="-1" />
+										<ProgramChange Value="-1" />
+										<NoteEditorFoldInZoom Value="-1" />
+										<NoteEditorFoldInScroll Value="0" />
+										<NoteEditorFoldOutZoom Value="-1" />
+										<NoteEditorFoldOutScroll Value="0" />
+										<NoteEditorFoldScaleZoom Value="-1" />
+										<NoteEditorFoldScaleScroll Value="0" />
+										<NoteSpellingPreference Value="0" />
+										<AccidentalSpellingPreference Value="3" />
+										<PreferFlatRootNote Value="false" />
+										<ExpressionGrid>
+											<FixedNumerator Value="1" />
+											<FixedDenominator Value="16" />
+											<GridIntervalPixel Value="20" />
+											<Ntoles Value="2" />
+											<SnapToGrid Value="false" />
+											<Fixed Value="false" />
+										</ExpressionGrid>
+									</MidiClip>
 								</Events>
 								<AutomationTransformViewState>
 									<IsTransformPending Value="false" />
@@ -3124,10 +3369,10 @@
 						<Automation>
 							<Events>
 								<EnumEvent Id="0" Time="-63072000" Value="201" />
-								<EnumEvent Id="2" Time="44" Value="200" />
-								<EnumEvent Id="4" Time="50" Value="302" />
-								<EnumEvent Id="6" Time="53" Value="422" />
-								<EnumEvent Id="12" Time="59.75" Value="4" />
+								<EnumEvent Id="21" Time="56" Value="200" />
+								<EnumEvent Id="20" Time="62" Value="302" />
+								<EnumEvent Id="19" Time="65" Value="422" />
+								<EnumEvent Id="18" Time="71.75" Value="4" />
 							</Events>
 							<AutomationTransformViewState>
 								<IsTransformPending Value="false" />
@@ -3951,7 +4196,7 @@
 			<LoopStart Value="8.5" />
 			<LoopLength Value="17" />
 			<LoopIsSongStart Value="false" />
-			<CurrentTime Value="38" />
+			<CurrentTime Value="26" />
 			<PunchIn Value="false" />
 			<PunchOut Value="false" />
 			<MetronomeTickDuration Value="0" />
@@ -3977,15 +4222,15 @@
 		<InKey Value="true" />
 		<SmpteFormat Value="0" />
 		<TimeSelection>
-			<AnchorTime Value="38" />
-			<OtherTime Value="38" />
+			<AnchorTime Value="26" />
+			<OtherTime Value="26" />
 		</TimeSelection>
 		<SequencerNavigator>
 			<BeatTimeHelper>
-				<CurrentZoom Value="0.0467836257309941494" />
+				<CurrentZoom Value="0.0467930617184348502" />
 			</BeatTimeHelper>
-			<ScrollerPos X="0" Y="0" />
-			<ClientSize X="901" Y="337" />
+			<ScrollerPos X="-784" Y="0" />
+			<ClientSize X="902" Y="337" />
 		</SequencerNavigator>
 		<IsContentSplitterOpen Value="true" />
 		<IsExpressionSplitterOpen Value="true" />
@@ -4203,7 +4448,7 @@
 					<RandomAmount Value="0" />
 					<VelocityAmount Value="0" />
 					<Annotation Value="" />
-					<Selection Value="true" />
+					<Selection Value="false" />
 					<SourceContext />
 				</Groove>
 			</Grooves>
@@ -4215,7 +4460,7 @@
 		<ArrangementOverdub Value="false" />
 		<ColorSequenceIndex Value="82861509" />
 		<AutoColorPickerForPlayerAndGroupTracks>
-			<NextColorIndex Value="6" />
+			<NextColorIndex Value="8" />
 		</AutoColorPickerForPlayerAndGroupTracks>
 		<AutoColorPickerForReturnAndMainTracks>
 			<NextColorIndex Value="14" />
@@ -4269,11 +4514,11 @@
 		<NoteAlgorithms>
 			<ArpeggiateAlgorithm Id="0">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="20" Name="Rate" />
-					<NamedRemoteableKeyMidi Id="21" Name="Steps" />
-					<NamedRemoteableKeyMidi Id="22" Name="Distance" />
-					<NamedRemoteableKeyMidi Id="23" Name="Gate" />
-					<NamedRemoteableKeyMidi Id="24" Name="Style" />
+					<NamedRemoteableKeyMidi Id="25" Name="Rate" />
+					<NamedRemoteableKeyMidi Id="26" Name="Steps" />
+					<NamedRemoteableKeyMidi Id="27" Name="Distance" />
+					<NamedRemoteableKeyMidi Id="28" Name="Gate" />
+					<NamedRemoteableKeyMidi Id="29" Name="Style" />
 				</NamedKeyMidiRemoteables>
 				<Rate Value="10" />
 				<Steps Value="2" />
@@ -4283,9 +4528,9 @@
 			</ArpeggiateAlgorithm>
 			<SpanAlgorithm Id="1">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="12" Name="Mode" />
-					<NamedRemoteableKeyMidi Id="13" Name="LengthVariation" />
-					<NamedRemoteableKeyMidi Id="14" Name="LengthOffset" />
+					<NamedRemoteableKeyMidi Id="15" Name="Mode" />
+					<NamedRemoteableKeyMidi Id="16" Name="LengthVariation" />
+					<NamedRemoteableKeyMidi Id="17" Name="LengthOffset" />
 				</NamedKeyMidiRemoteables>
 				<Mode Value="1" />
 				<ChordThreshold Value="10" />
@@ -4294,10 +4539,10 @@
 			</SpanAlgorithm>
 			<ConnectAlgorithm Id="2">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="16" Name="Tie" />
-					<NamedRemoteableKeyMidi Id="17" Name="Density" />
-					<NamedRemoteableKeyMidi Id="18" Name="Spread" />
-					<NamedRemoteableKeyMidi Id="19" Name="Rate" />
+					<NamedRemoteableKeyMidi Id="20" Name="Tie" />
+					<NamedRemoteableKeyMidi Id="21" Name="Density" />
+					<NamedRemoteableKeyMidi Id="22" Name="Spread" />
+					<NamedRemoteableKeyMidi Id="23" Name="Rate" />
 				</NamedKeyMidiRemoteables>
 				<Tie Value="0" />
 				<Density Value="1" />
@@ -4306,15 +4551,15 @@
 			</ConnectAlgorithm>
 			<OrnamentAlgorithm Id="3">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="36" Name="FlamEnabled" />
-					<NamedRemoteableKeyMidi Id="37" Name="FlamPosition" />
-					<NamedRemoteableKeyMidi Id="38" Name="FlamVelocity" />
-					<NamedRemoteableKeyMidi Id="39" Name="GraceNotesEnabled" />
-					<NamedRemoteableKeyMidi Id="40" Name="GraceNotesChance" />
-					<NamedRemoteableKeyMidi Id="41" Name="GraceNotesVelocity" />
-					<NamedRemoteableKeyMidi Id="42" Name="GraceNotesPosition" />
-					<NamedRemoteableKeyMidi Id="43" Name="GraceNotesAmount" />
-					<NamedRemoteableKeyMidi Id="44" Name="GraceNotesPitch" />
+					<NamedRemoteableKeyMidi Id="45" Name="FlamEnabled" />
+					<NamedRemoteableKeyMidi Id="46" Name="FlamPosition" />
+					<NamedRemoteableKeyMidi Id="47" Name="FlamVelocity" />
+					<NamedRemoteableKeyMidi Id="48" Name="GraceNotesEnabled" />
+					<NamedRemoteableKeyMidi Id="49" Name="GraceNotesChance" />
+					<NamedRemoteableKeyMidi Id="50" Name="GraceNotesVelocity" />
+					<NamedRemoteableKeyMidi Id="51" Name="GraceNotesPosition" />
+					<NamedRemoteableKeyMidi Id="52" Name="GraceNotesAmount" />
+					<NamedRemoteableKeyMidi Id="53" Name="GraceNotesPitch" />
 				</NamedKeyMidiRemoteables>
 				<FlamEnabled Value="true" />
 				<FlamPosition Value="-0.200000003" />
@@ -4328,11 +4573,11 @@
 			</OrnamentAlgorithm>
 			<RecombineAlgorithm Id="4">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="20" Name="Dimension" />
-					<NamedRemoteableKeyMidi Id="21" Name="Shuffle" />
-					<NamedRemoteableKeyMidi Id="22" Name="Mirror" />
-					<NamedRemoteableKeyMidi Id="23" Name="RotateAmount" />
-					<NamedRemoteableKeyMidi Id="24" Name="RotateOnGrid" />
+					<NamedRemoteableKeyMidi Id="25" Name="Dimension" />
+					<NamedRemoteableKeyMidi Id="26" Name="Shuffle" />
+					<NamedRemoteableKeyMidi Id="27" Name="Mirror" />
+					<NamedRemoteableKeyMidi Id="28" Name="RotateAmount" />
+					<NamedRemoteableKeyMidi Id="29" Name="RotateOnGrid" />
 				</NamedKeyMidiRemoteables>
 				<PermutedDimension Value="0" />
 				<Shuffle Value="false" />
@@ -4342,11 +4587,11 @@
 			</RecombineAlgorithm>
 			<QuantizeAlgorithm Id="5">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="20" Name="TripletReference" />
-					<NamedRemoteableKeyMidi Id="21" Name="QuantizeReference" />
-					<NamedRemoteableKeyMidi Id="22" Name="Amount" />
-					<NamedRemoteableKeyMidi Id="23" Name="QuantizeNoteStarts" />
-					<NamedRemoteableKeyMidi Id="24" Name="QuantizeNoteEnds" />
+					<NamedRemoteableKeyMidi Id="25" Name="TripletReference" />
+					<NamedRemoteableKeyMidi Id="26" Name="QuantizeReference" />
+					<NamedRemoteableKeyMidi Id="27" Name="Amount" />
+					<NamedRemoteableKeyMidi Id="28" Name="QuantizeNoteStarts" />
+					<NamedRemoteableKeyMidi Id="29" Name="QuantizeNoteEnds" />
 				</NamedKeyMidiRemoteables>
 				<Reference Value="0" />
 				<TripletReference Value="false" />
@@ -4356,10 +4601,10 @@
 			</QuantizeAlgorithm>
 			<StrumAlgorithm Id="6">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="16" Name="Threshold" />
-					<NamedRemoteableKeyMidi Id="17" Name="Low" />
-					<NamedRemoteableKeyMidi Id="18" Name="High" />
-					<NamedRemoteableKeyMidi Id="19" Name="Tension" />
+					<NamedRemoteableKeyMidi Id="20" Name="Threshold" />
+					<NamedRemoteableKeyMidi Id="21" Name="Low" />
+					<NamedRemoteableKeyMidi Id="22" Name="High" />
+					<NamedRemoteableKeyMidi Id="23" Name="Tension" />
 				</NamedKeyMidiRemoteables>
 				<ChordThreshold Value="0" />
 				<StrumLow Value="0" />
@@ -4368,18 +4613,18 @@
 			</StrumAlgorithm>
 			<TimeWarpAlgorithm Id="7">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="84" Name="StretchNoteEnd" />
-					<NamedRemoteableKeyMidi Id="85" Name="PreserveTimeRange" />
-					<NamedRemoteableKeyMidi Id="86" Name="Quantize" />
-					<NamedRemoteableKeyMidi Id="87" Name="Value1" />
-					<NamedRemoteableKeyMidi Id="88" Name="Time1" />
-					<NamedRemoteableKeyMidi Id="89" Name="IsActive1" />
-					<NamedRemoteableKeyMidi Id="90" Name="Value2" />
-					<NamedRemoteableKeyMidi Id="91" Name="Time2" />
-					<NamedRemoteableKeyMidi Id="92" Name="IsActive2" />
-					<NamedRemoteableKeyMidi Id="93" Name="Value3" />
-					<NamedRemoteableKeyMidi Id="94" Name="Time3" />
-					<NamedRemoteableKeyMidi Id="95" Name="IsActive3" />
+					<NamedRemoteableKeyMidi Id="105" Name="StretchNoteEnd" />
+					<NamedRemoteableKeyMidi Id="106" Name="PreserveTimeRange" />
+					<NamedRemoteableKeyMidi Id="107" Name="Quantize" />
+					<NamedRemoteableKeyMidi Id="108" Name="Value1" />
+					<NamedRemoteableKeyMidi Id="109" Name="Time1" />
+					<NamedRemoteableKeyMidi Id="110" Name="IsActive1" />
+					<NamedRemoteableKeyMidi Id="111" Name="Value2" />
+					<NamedRemoteableKeyMidi Id="112" Name="Time2" />
+					<NamedRemoteableKeyMidi Id="113" Name="IsActive2" />
+					<NamedRemoteableKeyMidi Id="114" Name="Value3" />
+					<NamedRemoteableKeyMidi Id="115" Name="Time3" />
+					<NamedRemoteableKeyMidi Id="116" Name="IsActive3" />
 				</NamedKeyMidiRemoteables>
 				<Breakpoints>
 					<Breakpoint Id="0">
@@ -4416,29 +4661,29 @@
 			</TimeWarpAlgorithm>
 			<RhythmAlgorithm Id="8">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="56" Name="Density" />
-					<NamedRemoteableKeyMidi Id="57" Name="Repetitions" />
-					<NamedRemoteableKeyMidi Id="58" Name="Pattern" />
-					<NamedRemoteableKeyMidi Id="59" Name="Steps" />
-					<NamedRemoteableKeyMidi Id="60" Name="Pitch" />
-					<NamedRemoteableKeyMidi Id="61" Name="Velocity" />
-					<NamedRemoteableKeyMidi Id="62" Name="Accent" />
-					<NamedRemoteableKeyMidi Id="63" Name="Period" />
-					<NamedRemoteableKeyMidi Id="64" Name="Offset" />
-					<NamedRemoteableKeyMidi Id="65" Name="Shift" />
-					<NamedRemoteableKeyMidi Id="66" Name="StepDuration" />
-					<NamedRemoteableKeyMidi Id="67" Name="Split" />
-					<NamedRemoteableKeyMidi Id="68" Name="VelocityOffsetIncrement" />
-					<NamedRemoteableKeyMidi Id="69" Name="VelocityOffsetDecrement" />
+					<NamedRemoteableKeyMidi Id="70" Name="Density" />
+					<NamedRemoteableKeyMidi Id="71" Name="Repetitions" />
+					<NamedRemoteableKeyMidi Id="72" Name="Pattern" />
+					<NamedRemoteableKeyMidi Id="73" Name="Steps" />
+					<NamedRemoteableKeyMidi Id="74" Name="Pitch" />
+					<NamedRemoteableKeyMidi Id="75" Name="Velocity" />
+					<NamedRemoteableKeyMidi Id="76" Name="Accent" />
+					<NamedRemoteableKeyMidi Id="77" Name="Period" />
+					<NamedRemoteableKeyMidi Id="78" Name="Offset" />
+					<NamedRemoteableKeyMidi Id="79" Name="Shift" />
+					<NamedRemoteableKeyMidi Id="80" Name="StepDuration" />
+					<NamedRemoteableKeyMidi Id="81" Name="Split" />
+					<NamedRemoteableKeyMidi Id="82" Name="VelocityOffsetIncrement" />
+					<NamedRemoteableKeyMidi Id="83" Name="VelocityOffsetDecrement" />
 				</NamedKeyMidiRemoteables>
-				<Density Value="2" />
+				<Density Value="4" />
 				<Repetitions Value="1" />
-				<Pattern Value="0" />
-				<PatternLength Value="2" />
+				<Pattern Value="14" />
+				<PatternLength Value="8" />
 				<Pitch Value="36" />
 				<Velocity Value="100" />
 				<Accent Value="127" />
-				<Period Value="2" />
+				<Period Value="4" />
 				<Offset Value="0" />
 				<Shift Value="0" />
 				<StepDuration Value="7" />
@@ -4446,13 +4691,13 @@
 			</RhythmAlgorithm>
 			<StacksAlgorithm Id="9">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="48" Name="AppendChord" />
-					<NamedRemoteableKeyMidi Id="49" Name="DeleteSelectedChord" />
-					<NamedRemoteableKeyMidi Id="50" Name="RootPitch1" />
-					<NamedRemoteableKeyMidi Id="51" Name="Inversion1" />
-					<NamedRemoteableKeyMidi Id="52" Name="Rule1" />
-					<NamedRemoteableKeyMidi Id="53" Name="Duration1" />
-					<NamedRemoteableKeyMidi Id="54" Name="Offset1" />
+					<NamedRemoteableKeyMidi Id="60" Name="AppendChord" />
+					<NamedRemoteableKeyMidi Id="61" Name="DeleteSelectedChord" />
+					<NamedRemoteableKeyMidi Id="62" Name="RootPitch1" />
+					<NamedRemoteableKeyMidi Id="63" Name="Inversion1" />
+					<NamedRemoteableKeyMidi Id="64" Name="Rule1" />
+					<NamedRemoteableKeyMidi Id="65" Name="Duration1" />
+					<NamedRemoteableKeyMidi Id="66" Name="Offset1" />
 				</NamedKeyMidiRemoteables>
 				<Sequence>
 					<Chord Id="8">
@@ -4468,13 +4713,13 @@
 			</StacksAlgorithm>
 			<ShapeAlgorithm Id="10">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="28" Name="ShapePresets" />
-					<NamedRemoteableKeyMidi Id="29" Name="Rate" />
-					<NamedRemoteableKeyMidi Id="30" Name="Tie" />
-					<NamedRemoteableKeyMidi Id="31" Name="Density" />
-					<NamedRemoteableKeyMidi Id="32" Name="MinPitch" />
-					<NamedRemoteableKeyMidi Id="33" Name="MaxPitch" />
-					<NamedRemoteableKeyMidi Id="34" Name="PitchVariation" />
+					<NamedRemoteableKeyMidi Id="35" Name="ShapePresets" />
+					<NamedRemoteableKeyMidi Id="36" Name="Rate" />
+					<NamedRemoteableKeyMidi Id="37" Name="Tie" />
+					<NamedRemoteableKeyMidi Id="38" Name="Density" />
+					<NamedRemoteableKeyMidi Id="39" Name="MinPitch" />
+					<NamedRemoteableKeyMidi Id="40" Name="MaxPitch" />
+					<NamedRemoteableKeyMidi Id="41" Name="PitchVariation" />
 				</NamedKeyMidiRemoteables>
 				<ShapeLevels>
 					<RemoteableFloat Id="0" Value="0" />
@@ -4509,14 +4754,14 @@
 			</ShapeAlgorithm>
 			<SeedAlgorithm Id="11">
 				<NamedKeyMidiRemoteables>
-					<NamedRemoteableKeyMidi Id="32" Name="Density" />
-					<NamedRemoteableKeyMidi Id="33" Name="MinPitch" />
-					<NamedRemoteableKeyMidi Id="34" Name="MaxPitch" />
-					<NamedRemoteableKeyMidi Id="35" Name="MinDuration" />
-					<NamedRemoteableKeyMidi Id="36" Name="MaxDuration" />
-					<NamedRemoteableKeyMidi Id="37" Name="MinVelocity" />
-					<NamedRemoteableKeyMidi Id="38" Name="MaxVelocity" />
-					<NamedRemoteableKeyMidi Id="39" Name="VerticalLimit" />
+					<NamedRemoteableKeyMidi Id="40" Name="Density" />
+					<NamedRemoteableKeyMidi Id="41" Name="MinPitch" />
+					<NamedRemoteableKeyMidi Id="42" Name="MaxPitch" />
+					<NamedRemoteableKeyMidi Id="43" Name="MinDuration" />
+					<NamedRemoteableKeyMidi Id="44" Name="MaxDuration" />
+					<NamedRemoteableKeyMidi Id="45" Name="MinVelocity" />
+					<NamedRemoteableKeyMidi Id="46" Name="MaxVelocity" />
+					<NamedRemoteableKeyMidi Id="47" Name="VerticalLimit" />
 				</NamedKeyMidiRemoteables>
 				<NotesDensity Value="0.5" />
 				<MinPitch Value="60" />
@@ -4530,18 +4775,18 @@
 			<PitchFilterAlgorithm Id="12">
 				<NamedKeyMidiRemoteables />
 				<PitchClasses>
-					<RemoteableBool Id="5136" Value="false" />
-					<RemoteableBool Id="5137" Value="false" />
-					<RemoteableBool Id="5138" Value="false" />
-					<RemoteableBool Id="5139" Value="false" />
-					<RemoteableBool Id="5140" Value="false" />
-					<RemoteableBool Id="5141" Value="false" />
-					<RemoteableBool Id="5142" Value="false" />
-					<RemoteableBool Id="5143" Value="false" />
-					<RemoteableBool Id="5144" Value="false" />
-					<RemoteableBool Id="5145" Value="false" />
-					<RemoteableBool Id="5146" Value="false" />
-					<RemoteableBool Id="5147" Value="false" />
+					<RemoteableBool Id="6000" Value="false" />
+					<RemoteableBool Id="6001" Value="false" />
+					<RemoteableBool Id="6002" Value="false" />
+					<RemoteableBool Id="6003" Value="false" />
+					<RemoteableBool Id="6004" Value="false" />
+					<RemoteableBool Id="6005" Value="false" />
+					<RemoteableBool Id="6006" Value="false" />
+					<RemoteableBool Id="6007" Value="false" />
+					<RemoteableBool Id="6008" Value="false" />
+					<RemoteableBool Id="6009" Value="false" />
+					<RemoteableBool Id="6010" Value="false" />
+					<RemoteableBool Id="6011" Value="false" />
 				</PitchClasses>
 				<DrumPad Value="128" />
 				<Invert Value="false" />
