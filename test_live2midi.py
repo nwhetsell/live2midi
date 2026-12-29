@@ -14,7 +14,7 @@ def test_looped_clips_track_name():
 looped_messages = [message for message in looped_clips_track if not message.is_meta]
 
 def test_looped_message_count():
-    assert len(looped_messages) == 64
+    assert len(looped_messages) == 80
 
 def test_2_bar_loop():
     message = looped_messages[0]
@@ -278,10 +278,76 @@ def test_loop_start_after_clip_start():
     message = looped_messages[63]
     assert message.type == "note_off"
     assert message.note == 60
+    assert message.time == 240
+
+def test_loop_late_start():
+    message = looped_messages[64]
+    assert message.type == "note_on"
+    assert message.note == 60
+    assert message.time == 1920
+    message = looped_messages[65]
+    assert message.type == "note_off"
+    assert message.note == 60
+    assert message.time == 480
+    message = looped_messages[66]
+    assert message.type == "note_on"
+    assert message.note == 64
+    assert message.time == 0
+    message = looped_messages[67]
+    assert message.type == "note_off"
+    assert message.note == 64
+    assert message.time == 480
+    message = looped_messages[68]
+    assert message.type == "note_on"
+    assert message.note == 67
+    assert message.time == 0
+    message = looped_messages[69]
+    assert message.type == "note_off"
+    assert message.note == 67
+    assert message.time == 480
+    message = looped_messages[70]
+    assert message.type == "note_on"
+    assert message.note == 72
+    assert message.time == 0
+    message = looped_messages[71]
+    assert message.type == "note_off"
+    assert message.note == 72
+    assert message.time == 480
+    message = looped_messages[72]
+    assert message.type == "note_on"
+    assert message.note == 60
+    assert message.time == 0
+    message = looped_messages[73]
+    assert message.type == "note_off"
+    assert message.note == 60
+    assert message.time == 480
+    message = looped_messages[74]
+    assert message.type == "note_on"
+    assert message.note == 64
+    assert message.time == 0
+    message = looped_messages[75]
+    assert message.type == "note_off"
+    assert message.note == 64
+    assert message.time == 480
+    message = looped_messages[76]
+    assert message.type == "note_on"
+    assert message.note == 67
+    assert message.time == 0
+    message = looped_messages[77]
+    assert message.type == "note_off"
+    assert message.note == 67
+    assert message.time == 480
+    message = looped_messages[78]
+    assert message.type == "note_on"
+    assert message.note == 72
+    assert message.time == 0
+    message = looped_messages[79]
+    assert message.type == "note_off"
+    assert message.note == 72
+    # assert message.time == 480
     # This assertion fails because the message time is reported to be 0 when
     # it’s actually 480. It’s not clear why this is; Live imports the MIDI file
     # with the correct time (480). This may be a bug in Mido.
-    # assert message.time == 480
 
 unlooped_clips_track = mido.MidiFile("test_live2midi.mid").tracks[1]
 

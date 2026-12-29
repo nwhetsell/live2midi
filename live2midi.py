@@ -148,8 +148,10 @@ def live2midi(file_path: Path, arrangement_loop=False, midi_type=1, output_file_
                     console.print(f"Looping {len(looped_notes)} notes:")
                     console.print(note_table(looped_notes))
 
-                time_offset = loop_end
                 loop_duration = loop_end - loop_start
+                time_offset = loop_duration
+                if loop_start_relative < 0:
+                    time_offset -= loop_start_relative
                 max_time = midi_clip_end - midi_clip_start + loop_duration
                 while time_offset < max_time:
                     for note in copy.deepcopy(looped_notes):
